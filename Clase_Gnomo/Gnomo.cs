@@ -11,12 +11,14 @@ namespace Clase_Gnomo
     {
         protected String nombre;
         protected String color;
+        protected int vida;
 
 
-        public Gnomo(String nombre, String color)
+        public Gnomo(String nombre, String color, int vida)
         {
             this.nombre = nombre;
             this.color = color;
+            this.vida = vida;
         }
     }
 
